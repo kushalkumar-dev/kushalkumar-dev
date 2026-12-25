@@ -1,4 +1,4 @@
-# 💫 About Me:
+                        HI ,I'M KUSHALKUMAR D
 🚀 About Me<br><br>- 🎓 Computer Science Engineering student specializing in AI & ML.<br>- 💻 Passionate about programming, technology, and software development.<br>- 🐍 Exploring Python and its applications in AI and software development.<br>- 🔧 Interested in Git, GitHub, and collaborative development.<br>- 🤖 Interested in Artificial Intelligence, Machine Learning, and Data Science.<br>- 🎯 Focused on building innovative projects and solving real-world problems.
 
 
